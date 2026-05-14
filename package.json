@@ -1,0 +1,8 @@
+{
+  "name": "vian-root",
+  "private": true,
+  "scripts": {
+    "test": "npm --prefix VIAN-main/functions test",
+    "test:coverage": "npm --prefix VIAN-main/functions run test:coverage"
+  }
+}
